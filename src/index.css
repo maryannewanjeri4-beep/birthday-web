@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF8F6;
+  --color-forest: #1F3A2C;
+  --color-vine: #3B6E52;
+  --color-sage: #DCE3D8;
+  --color-rose: #B5546C;
+  --color-gold: #B8944F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
