@@ -1,7 +1,8 @@
-const PHOTOS = "/photos";
-const VIDEOS = "/videos";
-const MUSIC = "/music";
 
+const BASE = import.meta.env.BASE_URL;
+const PHOTOS = `${BASE}photos`;
+const VIDEOS = `${BASE}videos`;
+const MUSIC = `${BASE}music`;
 
 // Index 2 (Chapter III: "Becoming Mum") is where black-and-white fades into colour
 export const COLOUR_START_INDEX = 2;
